@@ -1,0 +1,22 @@
+{
+  "name": "daily-weather-report",
+  "version": "1.0.0",
+  "description": "Automated weather data collection from AccuWeather using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "run:weather": "playwright test tests/weather/daily-weather.spec.ts",
+    "run:hourly": "bash scripts/run-hourly.sh",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  macOS LaunchAgent — Run weather scraper every hour
+
+  SETUP:
+    1. Edit WorkingDirectory and ProgramArguments paths below to match your installation.
+    2. Copy to ~/Library/LaunchAgents/
+         cp scripts/com.weather.scraper.plist ~/Library/LaunchAgents/
+    3. Load the agent:
+         launchctl load ~/Library/LaunchAgents/com.weather.scraper.plist
+    4. Check status:
+         launchctl list | grep weather
+    5. To unload:
+         launchctl unload ~/Library/LaunchAgents/com.weather.scraper.plist
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.weather.scraper</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/sb_ngocpham/Desktop/git/daily-weather-report/scripts/run-hourly.sh</string>
+    <string>1</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/sb_ngocpham/Desktop/git/daily-weather-report</string>
+
+  <key>StartInterval</key>
+  <integer>3600</integer>
+
+  <key>StandardOutPath</key>
+  <string>/Users/sb_ngocpham/Desktop/git/daily-weather-report/logs/launchd.stdout.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/sb_ngocpham/Desktop/git/daily-weather-report/logs/launchd.stderr.log</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>NODE_ENV</key>
+    <string>production</string>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <false/>
+
+  <key>KeepAlive</key>
+  <false/>
+</dict>
+</plist>
