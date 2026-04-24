@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Report — Ho Chi Minh City</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f0f4f8; color: #2d3748; }
+    header { background: linear-gradient(135deg, #1a56db, #0e9f6e); color: white; padding: 2rem; }
+    header h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    header p { opacity: 0.9; font-size: 0.95rem; }
+    .container { max-width: 1400px; margin: 0 auto; padding: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .card { background: white; border-radius: 8px; padding: 1.2rem; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+    .card h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: #718096; margin-bottom: 0.4rem; }
+    .card .value { font-size: 1.5rem; font-weight: 700; color: #2d3748; }
+    .card .sub { font-size: 0.85rem; color: #718096; margin-top: 0.2rem; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.1); margin-top: 1.5rem; }
+    thead { background: #2d3748; color: white; }
+    th { padding: 0.8rem 1rem; text-align: left; font-size: 0.85rem; font-weight: 600; }
+    td { padding: 0.75rem 1rem; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f7fafc; }
+    tr:nth-child(even) td { background: #fafafa; }
+    .period { line-height: 1.6; }
+    .period.day { color: #744210; }
+    .period.night { color: #2c5282; }
+    .celsius { color: #718096; font-size: 0.85rem; }
+    .valid { color: #38a169; font-weight: bold; margin-left: 4px; }
+    .invalid { color: #e53e3e; font-weight: bold; margin-left: 4px; }
+    .badge { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 9999px; font-size: 0.8rem; font-weight: bold; }
+    .badge.pass { background: #c6f6d5; color: #276749; }
+    .badge.fail { background: #fed7d7; color: #9b2c2c; }
+    .section-title { font-size: 1.1rem; font-weight: 700; color: #2d3748; margin: 1.5rem 0 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid #e2e8f0; }
+    .failures { background: #fff5f5; border: 1px solid #feb2b2; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    .failures li { margin: 0.3rem 0 0.3rem 1rem; font-size: 0.9rem; color: #742a2a; }
+    footer { text-align: center; padding: 2rem; color: #718096; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daily Weather Report — Ho Chi Minh City</h1>
+    <p>Date Range: April 24 - May 8 &nbsp;|&nbsp; 15 days &nbsp;|&nbsp; Generated: 4/24/2026, 11:12:24 AM</p>
+    <p>Validation: <span class="badge pass">ALL PASS</span> (30/30 temperature conversions passed)</p>
+  </header>
+
+  <div class="container">
+    <div class="section-title">Summary</div>
+    <div class="cards">
+      <div class="card">
+        <h3>Avg High</h3>
+        <div class="value">95.9°F</div>
+        <div class="sub">35.5°C</div>
+      </div>
+      <div class="card">
+        <h3>Avg Low</h3>
+        <div class="value">80.9°F</div>
+        <div class="sub">27.2°C</div>
+      </div>
+      <div class="card">
+        <h3>Max High</h3>
+        <div class="value">99°F</div>
+        <div class="sub">Monday, April 27</div>
+      </div>
+      <div class="card">
+        <h3>Min Low</h3>
+        <div class="value">79°F</div>
+        <div class="sub">Tuesday, April 28</div>
+      </div>
+      <div class="card">
+        <h3>Avg Day Humidity</h3>
+        <div class="value">54.5%</div>
+      </div>
+      <div class="card">
+        <h3>Avg Night Humidity</h3>
+        <div class="value">74%</div>
+      </div>
+      <div class="card">
+        <h3>Common Day Condition</h3>
+        <div class="value" style="font-size:1rem">Partly sunny</div>
+      </div>
+      <div class="card">
+        <h3>Common Night Condition</h3>
+        <div class="value" style="font-size:1rem">Partly cloudy</div>
+      </div>
+    </div>
+
+    
+
+    <div class="section-title">Daily Detail</div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Date</th>
+          <th>Day Condition</th>
+          <th>Day RealFeel</th>
+          <th>Day Humidity</th>
+          <th>Night Condition</th>
+          <th>Night RealFeel</th>
+          <th>Night Humidity</th>
+        </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td>1</td>
+        <td><strong>Friday, April 24</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Partly sunny</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 42°</td>
+        <td>50%</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Mainly clear</strong><br>
+            <span>80.6°F</span>
+            <span class="celsius">(27°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 30°</td>
+        <td>68%</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><strong>Saturday, April 25</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Partly sunny with a thunderstorm in spots</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 41°</td>
+        <td>57%</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Clear</strong><br>
+            <span>80.6°F</span>
+            <span class="celsius">(27°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 30°</td>
+        <td>75%</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><strong>Sunday, April 26</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Hazy sunshine and very warm</strong><br>
+            <span>96.8°F</span>
+            <span class="celsius">(36°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 42°</td>
+        <td>54%</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 32°</td>
+        <td>76%</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><strong>Monday, April 27</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Very warm with a blend of sun and clouds; an afternoon shower in places</strong><br>
+            <span>98.6°F</span>
+            <span class="celsius">(37°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 45°</td>
+        <td>57%</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Becoming cloudy, warm; a shower late</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 34°</td>
+        <td>77%</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><strong>Tuesday, April 28</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Intervals of clouds and sunshine with a thunderstorm in spots in the afternoon</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 42°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy</strong><br>
+            <span>78.8°F</span>
+            <span class="celsius">(26°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 32°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td><strong>Wednesday, April 29</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Some sun, then increasing clouds and very warm; a touch of rain in the afternoon</strong><br>
+            <span>96.8°F</span>
+            <span class="celsius">(36°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 45°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Clear</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 35°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td><strong>Thursday, April 30</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Partly sunny and very warm; a couple of afternoon showers</strong><br>
+            <span>96.8°F</span>
+            <span class="celsius">(36°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 44°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy and humid</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 35°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td><strong>Friday, May 1</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Cloudy with a little rain in the afternoon</strong><br>
+            <span>93.2°F</span>
+            <span class="celsius">(34°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 41°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly to mostly cloudy with a thunderstorm in spots late</strong><br>
+            <span>80.6°F</span>
+            <span class="celsius">(27°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 34°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td><strong>Saturday, May 2</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Cloudy with a couple of thunderstorms in the afternoon</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 41°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 34°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td><strong>Sunday, May 3</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Cloudy and very warm; a little morning rain followed by a couple of thunderstorms in the afternoon</strong><br>
+            <span>96.8°F</span>
+            <span class="celsius">(36°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 41°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Clearing</strong><br>
+            <span>80.6°F</span>
+            <span class="celsius">(27°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 34°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td><strong>Monday, May 4</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Variable cloudiness with a thunderstorm in spots; very warm</strong><br>
+            <span>96.8°F</span>
+            <span class="celsius">(36°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 44°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy</strong><br>
+            <span>82.4°F</span>
+            <span class="celsius">(28°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 35°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td><strong>Tuesday, May 5</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Mostly cloudy and remaining very warm with a thunderstorm in spots</strong><br>
+            <span>98.6°F</span>
+            <span class="celsius">(37°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 42°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Mostly cloudy; a thunderstorm in spots in the evening followed by a little rain late</strong><br>
+            <span>80.6°F</span>
+            <span class="celsius">(27°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 34°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td><strong>Wednesday, May 6</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>A passing morning shower; otherwise, clouds and breaks of sun</strong><br>
+            <span>93.2°F</span>
+            <span class="celsius">(34°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 44°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Partly cloudy</strong><br>
+            <span>78.8°F</span>
+            <span class="celsius">(26°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 33°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td><strong>Thursday, May 7</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Very warm with partial sunshine</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 45°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Mainly clear</strong><br>
+            <span>78.8°F</span>
+            <span class="celsius">(26°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 32°</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td><strong>Friday, May 8</strong></td>
+        <td>
+          <div class="period day">
+            <span class="icon">☀️</span>
+            <strong>Very warm with partial sunshine; a thundershower in spots in the afternoon</strong><br>
+            <span>95°F</span>
+            <span class="celsius">(35°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 45°</td>
+        <td>N/A</td>
+        <td>
+          <div class="period night">
+            <span class="icon">🌙</span>
+            <strong>Mainly clear</strong><br>
+            <span>78.8°F</span>
+            <span class="celsius">(26°C)</span>
+            <span class="valid">✓</span>
+          </div>
+        </td>
+        <td>RealFeel® 32°</td>
+        <td>N/A</td>
+      </tr></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Generated by Playwright Weather Scraper &nbsp;|&nbsp; Source: AccuWeather
+  </footer>
+</body>
+</html>

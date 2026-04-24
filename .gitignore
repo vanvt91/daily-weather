@@ -5,12 +5,6 @@ dist/
 .env.*.local
 
 # Playwright artifacts
-playwright-report/
-test-results/
-reports/*.json
-reports/*.csv
-reports/*.html
-reports/*.txt
 !reports/.gitkeep
 
 # OS

@@ -1,0 +1,881 @@
+{
+  "reportId": "weather_Ho_Chi_Minh_City_1777003944355",
+  "city": "Ho Chi Minh City",
+  "cityLocationId": "353981",
+  "country": "vn",
+  "generatedAt": "2026-04-24T04:12:24.355Z",
+  "dateRangeText": "April 24 - May 8",
+  "totalDays": 15,
+  "entries": [
+    {
+      "dayIndex": 1,
+      "dateText": "Friday, April 24",
+      "dateISO": "",
+      "dayOfWeek": "Friday",
+      "monthDay": "April 24",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly sunny",
+        "realFeel": "RealFeel® 42°",
+        "realFeelValue": 42,
+        "humidity": "50%",
+        "humidityValue": 50
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 80.6,
+          "celsius": 27,
+          "celsiusConverted": 27,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Mainly clear",
+        "realFeel": "RealFeel® 30°",
+        "realFeelValue": 30,
+        "humidity": "68%",
+        "humidityValue": 68
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 81,
+        "celsius": 27,
+        "celsiusConverted": 27.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T03:56:49.314Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=1"
+    },
+    {
+      "dayIndex": 2,
+      "dateText": "Saturday, April 25",
+      "dateISO": "",
+      "dayOfWeek": "Saturday",
+      "monthDay": "April 25",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly sunny with a thunderstorm in spots",
+        "realFeel": "RealFeel® 41°",
+        "realFeelValue": 41,
+        "humidity": "57%",
+        "humidityValue": 57
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 80.6,
+          "celsius": 27,
+          "celsiusConverted": 27,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Clear",
+        "realFeel": "RealFeel® 30°",
+        "realFeelValue": 30,
+        "humidity": "75%",
+        "humidityValue": 75
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 81,
+        "celsius": 27,
+        "celsiusConverted": 27.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T03:57:56.538Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=2"
+    },
+    {
+      "dayIndex": 3,
+      "dateText": "Sunday, April 26",
+      "dateISO": "",
+      "dayOfWeek": "Sunday",
+      "monthDay": "April 26",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 96.8,
+          "celsius": 36,
+          "celsiusConverted": 36,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Hazy sunshine and very warm",
+        "realFeel": "RealFeel® 42°",
+        "realFeelValue": 42,
+        "humidity": "54%",
+        "humidityValue": 54
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy",
+        "realFeel": "RealFeel® 32°",
+        "realFeelValue": 32,
+        "humidity": "76%",
+        "humidityValue": 76
+      },
+      "highTemp": {
+        "fahrenheit": 97,
+        "celsius": 36,
+        "celsiusConverted": 36.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T03:59:03.369Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=3"
+    },
+    {
+      "dayIndex": 4,
+      "dateText": "Monday, April 27",
+      "dateISO": "",
+      "dayOfWeek": "Monday",
+      "monthDay": "April 27",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 98.6,
+          "celsius": 37,
+          "celsiusConverted": 37,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Very warm with a blend of sun and clouds; an afternoon shower in places",
+        "realFeel": "RealFeel® 45°",
+        "realFeelValue": 45,
+        "humidity": "57%",
+        "humidityValue": 57
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Becoming cloudy, warm; a shower late",
+        "realFeel": "RealFeel® 34°",
+        "realFeelValue": 34,
+        "humidity": "77%",
+        "humidityValue": 77
+      },
+      "highTemp": {
+        "fahrenheit": 99,
+        "celsius": 37,
+        "celsiusConverted": 37.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:00:10.069Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=4"
+    },
+    {
+      "dayIndex": 5,
+      "dateText": "Tuesday, April 28",
+      "dateISO": "",
+      "dayOfWeek": "Tuesday",
+      "monthDay": "April 28",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Intervals of clouds and sunshine with a thunderstorm in spots in the afternoon",
+        "realFeel": "RealFeel® 42°",
+        "realFeelValue": 42,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 78.8,
+          "celsius": 26,
+          "celsiusConverted": 26,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy",
+        "realFeel": "RealFeel® 32°",
+        "realFeelValue": 32,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 79,
+        "celsius": 26,
+        "celsiusConverted": 26.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:01:16.640Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=5"
+    },
+    {
+      "dayIndex": 6,
+      "dateText": "Wednesday, April 29",
+      "dateISO": "",
+      "dayOfWeek": "Wednesday",
+      "monthDay": "April 29",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 96.8,
+          "celsius": 36,
+          "celsiusConverted": 36,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Some sun, then increasing clouds and very warm; a touch of rain in the afternoon",
+        "realFeel": "RealFeel® 45°",
+        "realFeelValue": 45,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Clear",
+        "realFeel": "RealFeel® 35°",
+        "realFeelValue": 35,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 97,
+        "celsius": 36,
+        "celsiusConverted": 36.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:02:23.324Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=6"
+    },
+    {
+      "dayIndex": 7,
+      "dateText": "Thursday, April 30",
+      "dateISO": "",
+      "dayOfWeek": "Thursday",
+      "monthDay": "April 30",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 96.8,
+          "celsius": 36,
+          "celsiusConverted": 36,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly sunny and very warm; a couple of afternoon showers",
+        "realFeel": "RealFeel® 44°",
+        "realFeelValue": 44,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy and humid",
+        "realFeel": "RealFeel® 35°",
+        "realFeelValue": 35,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 97,
+        "celsius": 36,
+        "celsiusConverted": 36.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:03:30.065Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=7"
+    },
+    {
+      "dayIndex": 8,
+      "dateText": "Friday, May 1",
+      "dateISO": "",
+      "dayOfWeek": "Friday",
+      "monthDay": "May 1",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 93.2,
+          "celsius": 34,
+          "celsiusConverted": 34,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Cloudy with a little rain in the afternoon",
+        "realFeel": "RealFeel® 41°",
+        "realFeelValue": 41,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 80.6,
+          "celsius": 27,
+          "celsiusConverted": 27,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly to mostly cloudy with a thunderstorm in spots late",
+        "realFeel": "RealFeel® 34°",
+        "realFeelValue": 34,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 93,
+        "celsius": 34,
+        "celsiusConverted": 33.9,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 81,
+        "celsius": 27,
+        "celsiusConverted": 27.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:04:36.947Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=8"
+    },
+    {
+      "dayIndex": 9,
+      "dateText": "Saturday, May 2",
+      "dateISO": "",
+      "dayOfWeek": "Saturday",
+      "monthDay": "May 2",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Cloudy with a couple of thunderstorms in the afternoon",
+        "realFeel": "RealFeel® 41°",
+        "realFeelValue": 41,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy",
+        "realFeel": "RealFeel® 34°",
+        "realFeelValue": 34,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:05:43.757Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=9"
+    },
+    {
+      "dayIndex": 10,
+      "dateText": "Sunday, May 3",
+      "dateISO": "",
+      "dayOfWeek": "Sunday",
+      "monthDay": "May 3",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 96.8,
+          "celsius": 36,
+          "celsiusConverted": 36,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Cloudy and very warm; a little morning rain followed by a couple of thunderstorms in the afternoon",
+        "realFeel": "RealFeel® 41°",
+        "realFeelValue": 41,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 80.6,
+          "celsius": 27,
+          "celsiusConverted": 27,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Clearing",
+        "realFeel": "RealFeel® 34°",
+        "realFeelValue": 34,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 97,
+        "celsius": 36,
+        "celsiusConverted": 36.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 81,
+        "celsius": 27,
+        "celsiusConverted": 27.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:06:50.472Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=10"
+    },
+    {
+      "dayIndex": 11,
+      "dateText": "Monday, May 4",
+      "dateISO": "",
+      "dayOfWeek": "Monday",
+      "monthDay": "May 4",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 96.8,
+          "celsius": 36,
+          "celsiusConverted": 36,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Variable cloudiness with a thunderstorm in spots; very warm",
+        "realFeel": "RealFeel® 44°",
+        "realFeelValue": 44,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 82.4,
+          "celsius": 28,
+          "celsiusConverted": 28,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy",
+        "realFeel": "RealFeel® 35°",
+        "realFeelValue": 35,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 97,
+        "celsius": 36,
+        "celsiusConverted": 36.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 82,
+        "celsius": 28,
+        "celsiusConverted": 27.8,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:07:57.155Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=11"
+    },
+    {
+      "dayIndex": 12,
+      "dateText": "Tuesday, May 5",
+      "dateISO": "",
+      "dayOfWeek": "Tuesday",
+      "monthDay": "May 5",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 98.6,
+          "celsius": 37,
+          "celsiusConverted": 37,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Mostly cloudy and remaining very warm with a thunderstorm in spots",
+        "realFeel": "RealFeel® 42°",
+        "realFeelValue": 42,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 80.6,
+          "celsius": 27,
+          "celsiusConverted": 27,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Mostly cloudy; a thunderstorm in spots in the evening followed by a little rain late",
+        "realFeel": "RealFeel® 34°",
+        "realFeelValue": 34,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 99,
+        "celsius": 37,
+        "celsiusConverted": 37.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 81,
+        "celsius": 27,
+        "celsiusConverted": 27.2,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:09:03.828Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=12"
+    },
+    {
+      "dayIndex": 13,
+      "dateText": "Wednesday, May 6",
+      "dateISO": "",
+      "dayOfWeek": "Wednesday",
+      "monthDay": "May 6",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 93.2,
+          "celsius": 34,
+          "celsiusConverted": 34,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "A passing morning shower; otherwise, clouds and breaks of sun",
+        "realFeel": "RealFeel® 44°",
+        "realFeelValue": 44,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 78.8,
+          "celsius": 26,
+          "celsiusConverted": 26,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Partly cloudy",
+        "realFeel": "RealFeel® 33°",
+        "realFeelValue": 33,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 93,
+        "celsius": 34,
+        "celsiusConverted": 33.9,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 79,
+        "celsius": 26,
+        "celsiusConverted": 26.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:10:10.565Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=13"
+    },
+    {
+      "dayIndex": 14,
+      "dateText": "Thursday, May 7",
+      "dateISO": "",
+      "dayOfWeek": "Thursday",
+      "monthDay": "May 7",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Very warm with partial sunshine",
+        "realFeel": "RealFeel® 45°",
+        "realFeelValue": 45,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 78.8,
+          "celsius": 26,
+          "celsiusConverted": 26,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Mainly clear",
+        "realFeel": "RealFeel® 32°",
+        "realFeelValue": 32,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 79,
+        "celsius": 26,
+        "celsiusConverted": 26.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:11:17.109Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=14"
+    },
+    {
+      "dayIndex": 15,
+      "dateText": "Friday, May 8",
+      "dateISO": "",
+      "dayOfWeek": "Friday",
+      "monthDay": "May 8",
+      "day": {
+        "period": "Day",
+        "label": "Afternoon",
+        "temperature": {
+          "fahrenheit": 95,
+          "celsius": 35,
+          "celsiusConverted": 35,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Very warm with partial sunshine; a thundershower in spots in the afternoon",
+        "realFeel": "RealFeel® 45°",
+        "realFeelValue": 45,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "night": {
+        "period": "Night",
+        "label": "Overnight",
+        "temperature": {
+          "fahrenheit": 78.8,
+          "celsius": 26,
+          "celsiusConverted": 26,
+          "conversionValid": true,
+          "unit": "F"
+        },
+        "weatherCondition": "Mainly clear",
+        "realFeel": "RealFeel® 32°",
+        "realFeelValue": 32,
+        "humidity": "N/A",
+        "humidityValue": null
+      },
+      "highTemp": {
+        "fahrenheit": 95,
+        "celsius": 35,
+        "celsiusConverted": 35,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "lowTemp": {
+        "fahrenheit": 79,
+        "celsius": 26,
+        "celsiusConverted": 26.1,
+        "conversionValid": true,
+        "unit": "F"
+      },
+      "scrapedAt": "2026-04-24T04:12:23.924Z",
+      "sourceUrl": "https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981?day=15"
+    }
+  ],
+  "summary": {
+    "averageHighF": 95.9,
+    "averageHighC": 35.5,
+    "averageLowF": 80.9,
+    "averageLowC": 27.2,
+    "maxHighF": 99,
+    "maxHighDay": "Monday, April 27",
+    "minLowF": 79,
+    "minLowDay": "Tuesday, April 28",
+    "averageHumidityDay": 54.5,
+    "averageHumidityNight": 74,
+    "mostCommonDayCondition": "Partly sunny",
+    "mostCommonNightCondition": "Partly cloudy",
+    "conditionBreakdown": {
+      "Partly sunny": 1,
+      "Partly sunny with a thunderstorm in spots": 1,
+      "Hazy sunshine and very warm": 1,
+      "Very warm with a blend of sun and clouds; an afternoon shower in places": 1,
+      "Intervals of clouds and sunshine with a thunderstorm in spots in the afternoon": 1,
+      "Some sun, then increasing clouds and very warm; a touch of rain in the afternoon": 1,
+      "Partly sunny and very warm; a couple of afternoon showers": 1,
+      "Cloudy with a little rain in the afternoon": 1,
+      "Cloudy with a couple of thunderstorms in the afternoon": 1,
+      "Cloudy and very warm; a little morning rain followed by a couple of thunderstorms in the afternoon": 1,
+      "Variable cloudiness with a thunderstorm in spots; very warm": 1,
+      "Mostly cloudy and remaining very warm with a thunderstorm in spots": 1,
+      "A passing morning shower; otherwise, clouds and breaks of sun": 1,
+      "Very warm with partial sunshine": 1,
+      "Very warm with partial sunshine; a thundershower in spots in the afternoon": 1,
+      "Mainly clear": 3,
+      "Clear": 2,
+      "Partly cloudy": 5,
+      "Becoming cloudy, warm; a shower late": 1,
+      "Partly cloudy and humid": 1,
+      "Partly to mostly cloudy with a thunderstorm in spots late": 1,
+      "Clearing": 1,
+      "Mostly cloudy; a thunderstorm in spots in the evening followed by a little rain late": 1
+    }
+  },
+  "validationResults": {
+    "totalChecks": 30,
+    "passed": 30,
+    "failed": 0,
+    "failures": []
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "config": {
+    "configFile": "/Users/admin/Documents/daily-weather/playwright.config.ts",
+    "rootDir": "/Users/admin/Documents/daily-weather/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/admin/Documents/daily-weather/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "/Users/admin/Documents/daily-weather/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "weather/daily-weather.spec.ts",
+      "file": "weather/daily-weather.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "AccuWeather Daily Forecast",
+          "file": "weather/daily-weather.spec.ts",
+          "line": 39,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Scrape all days and validate weather data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 1500000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1046077,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2026-04-24T03:54:59.281Z] INFO  [HomePage] Opening https://www.accuweather.com ...\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:01.920Z] INFO  [HomePage] Homepage loaded.\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:01.920Z] INFO  [HomePage] Selecting city: \"Ho Chi Minh City\"\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:04.658Z] INFO  [HomePage] Navigating directly to daily forecast: https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/daily-weather-forecast/353981\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:05.715Z] INFO  [BasePage] Cleaning template URL → https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/10-day-weather-forecast/353981\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:37.003Z] INFO  [HomePage] Loaded: https://www.accuweather.com/en/vn/ho-chi-minh-city/353981/10-day-weather-forecast/353981\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:37.108Z] INFO  City: Ho Chi Minh City | Unit: °C\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:38.908Z] INFO  [DailyForecastPage] Found 15 day cards using: .daily-forecast-card\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:42.325Z] INFO  Day cards found: 15\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:55:42.326Z] STEP  Step: Day 1 - Friday, April 24\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:56:49.313Z] INFO  [HourlyForecastPage] Extracted 13 humidity samples from 18 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:56:49.314Z] STEP  Step: Day 2 - Saturday, April 25\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:57:56.537Z] INFO  [HourlyForecastPage] Extracted 24 humidity samples from 29 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:57:56.538Z] STEP  Step: Day 3 - Sunday, April 26\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:59:03.368Z] INFO  [HourlyForecastPage] Extracted 24 humidity samples from 29 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T03:59:03.369Z] STEP  Step: Day 4 - Monday, April 27\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:00:10.068Z] INFO  [HourlyForecastPage] Extracted 24 humidity samples from 29 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:00:10.069Z] STEP  Step: Day 5 - Tuesday, April 28\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:01:16.640Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:01:16.640Z] STEP  Step: Day 6 - Wednesday, April 29\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:02:23.324Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:02:23.324Z] STEP  Step: Day 7 - Thursday, April 30\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:03:30.064Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:03:30.065Z] STEP  Step: Day 8 - Friday, May 1\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:04:36.946Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:04:36.947Z] STEP  Step: Day 9 - Saturday, May 2\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:05:43.756Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:05:43.757Z] STEP  Step: Day 10 - Sunday, May 3\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:06:50.471Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:06:50.472Z] STEP  Step: Day 11 - Monday, May 4\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:07:57.155Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:07:57.155Z] STEP  Step: Day 12 - Tuesday, May 5\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:09:03.827Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:09:03.828Z] STEP  Step: Day 13 - Wednesday, May 6\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:10:10.564Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:10:10.565Z] STEP  Step: Day 14 - Thursday, May 7\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:11:17.109Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:11:17.109Z] STEP  Step: Day 15 - Friday, May 8\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.923Z] INFO  [HourlyForecastPage] Extracted 0 humidity samples from 5 rows\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  Missing field warnings (22)\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 5 - Tuesday, April 28] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 5 - Tuesday, April 28] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 6 - Wednesday, April 29] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 6 - Wednesday, April 29] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 7 - Thursday, April 30] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 7 - Thursday, April 30] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 8 - Friday, May 1] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 8 - Friday, May 1] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 9 - Saturday, May 2] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 9 - Saturday, May 2] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 10 - Sunday, May 3] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 10 - Sunday, May 3] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 11 - Monday, May 4] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 11 - Monday, May 4] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 12 - Tuesday, May 5] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 12 - Tuesday, May 5] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 13 - Wednesday, May 6] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 13 - Wednesday, May 6] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 14 - Thursday, May 7] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 14 - Thursday, May 7] NIGHT humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 15 - Friday, May 8] DAY humidity not found\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:23.924Z] WARN  [Day 15 - Friday, May 8] NIGHT humidity not found\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-04-24T03:54:52.761Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68da0141ce5d65fa4b8d-fc326d3c51bd0eafb3bb",
+              "file": "weather/daily-weather.spec.ts",
+              "line": 42,
+              "column": 7
+            },
+            {
+              "title": "Save reports in JSON and HTML formats",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 230,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2026-04-24T04:12:24.356Z] INFO  [FileReporter] JSON saved: /Users/admin/Documents/daily-weather/reports/weather_20260424041224..json\n"
+                        },
+                        {
+                          "text": "[2026-04-24T04:12:24.370Z] INFO  [FileReporter] HTML saved: /Users/admin/Documents/daily-weather/reports/weather_report_20260424041224..html\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-04-24T04:12:24.208Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "68da0141ce5d65fa4b8d-443ff7b790e9da1e7041",
+              "file": "weather/daily-weather.spec.ts",
+              "line": 142,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-04-24T03:54:52.253Z",
+    "duration": 1056691.441,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
